@@ -1,10 +1,10 @@
 {
   "app_id": "CallRecorder",
   "enabled": true,
-  "version": "1.1.7",
+  "version": "1.1.9",
   "filename": "CallRecorder_Setup.exe",
   "download_url": "https://github.com/BackUnit/Recorder/releases/download/last/CallRecorder_Setup.exe",
-  "sha256": "32667545f0f36e9b5a39373db0e8fc8c6e3cfc104bdb0f4c7fc4a76e0ab4aec7",
-  "release_notes": "Релиз версии v1.1.7",
-  "signature": "yEmVIVZn5T6l5NpWSGBnHksy5K+DXdISOhFbo7ejUrxeZe1bkwEdOyvgtVbA/QXBy0e3HTrCTQmg7p2xvxOFAg=="
+  "sha256": "8a1eead05186b81a45cb620967d22d8cb8ade5b23ac122e670682b1e74635d05",
+  "release_notes": "Релиз версии v1.1.9",
+  "signature": "3J7nT25R0nWfCzzl20ME43PjhtHN/iY4vzrAgOi3Rg6Inse/vr287bNXUM9oiJ4dkuUsNmFZG+n9shGsFXPLBA=="
 }
