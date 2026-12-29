@@ -1,10 +1,11 @@
 {
   "app_id": "CallRecorder",
   "enabled": true,
-  "version": "1.2.3",
+  "version": "1.2.4",
   "filename": "CallRecorder_Setup.exe",
   "download_url": "https://github.com/BackUnit/Recorder/releases/download/last/CallRecorder_Setup.exe",
-  "sha256": "8e7a5d7c6c364f9c77d6a3ba28ab4d6f9f2871b27dbc9d1f22bab245e33219a4",
-  "release_notes": "Релиз версии v1.2.3",
-  "signature": "sm5UoSeeEJWUcd2iXNNRdIhyxX4/BcPTRdg3uzb+qwI/eaq5ubot8Gv3Kad+vmcnV86xydsLnVzDLsoNh61bDA=="
+  "sha256": "2c9cb53739219a96b998e8ffce947218f033f3bfd4993b2694914d44d361fab3",
+  "release_notes": "Обновления\n• Новое окно загруженного обновления: больше места для описания.\n• Кнопки «Установить» и «Позже» прямо в окне.\n• Переливающаяся галочка в цветах выбранной темы.\n\nДля удобства\n• Описание релиза показывается с заголовками и списками.",
+  "release_notes_html": "<h4>Обновления</h4><ul><li>Новое окно загруженного обновления: больше места для описания.</li><li>Кнопки «Установить» и «Позже» прямо в окне.</li><li>Переливающаяся галочка в цветах выбранной темы.</li></ul><h4>Для удобства</h4><ul><li>Описание релиза показывается с заголовками и списками.</li></ul>",
+  "signature": "L1BPZ2RpMohvjtoQ1wSAtkz43KIjsNDeg6sBhjTjalpQWTeGzIE79bHAFFi5DzO2a76ieSyNxNylb+sFaVJwDw=="
 }
